@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Hebrew Homepage -->
+  <url>
+    <loc>https://bereshit-construction.co.il/</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="he-IL" href="https://bereshit-construction.co.il/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bereshit-construction.co.il/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bereshit-construction.co.il/"/>
+  </url>
+
+  <!-- English Homepage -->
+  <url>
+    <loc>https://bereshit-construction.co.il/en</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="he-IL" href="https://bereshit-construction.co.il/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bereshit-construction.co.il/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bereshit-construction.co.il/"/>
+  </url>
+
+  <!-- Service: קבלן שלד -->
+  <url>
+    <loc>https://bereshit-construction.co.il/services/kablan-sheled</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he-IL" href="https://bereshit-construction.co.il/services/kablan-sheled"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bereshit-construction.co.il/services/kablan-sheled"/>
+  </url>
+
+  <!-- Service: עבודות גמר -->
+  <url>
+    <loc>https://bereshit-construction.co.il/services/avodot-gmar</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he-IL" href="https://bereshit-construction.co.il/services/avodot-gmar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bereshit-construction.co.il/services/avodot-gmar"/>
+  </url>
+
+  <!-- Service: יזמות ובנייה -->
+  <url>
+    <loc>https://bereshit-construction.co.il/services/yizamut-ubinyan</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he-IL" href="https://bereshit-construction.co.il/services/yizamut-ubinyan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bereshit-construction.co.il/services/yizamut-ubinyan"/>
+  </url>
+
+  <!-- Service: שיפוצים -->
+  <url>
+    <loc>https://bereshit-construction.co.il/services/shikutzim</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he-IL" href="https://bereshit-construction.co.il/services/shikutzim"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bereshit-construction.co.il/services/shikutzim"/>
+  </url>
+
+  <!-- Service: ניהול פרויקטים -->
+  <url>
+    <loc>https://bereshit-construction.co.il/services/nihul-proyektim</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="he-IL" href="https://bereshit-construction.co.il/services/nihul-proyektim"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bereshit-construction.co.il/services/nihul-proyektim"/>
+  </url>
+
+  <!-- Legal pages -->
+  <url>
+    <loc>https://bereshit-construction.co.il/accessibility</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bereshit-construction.co.il/terms</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bereshit-construction.co.il/privacy</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bereshit-construction.co.il/cookies</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>
