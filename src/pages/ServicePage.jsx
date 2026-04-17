@@ -19,7 +19,7 @@ export default function ServicePage({ service }) {
   const hero   = isRTL ? service.heroHe   : service.heroEn
   const faq    = isRTL ? service.faqHe    : service.faqEn
 
-  const pageUrl = `https://bereshit-construction.co.il/services/${service.slug}`
+  const pageUrl = `https://www.bereshit-builders.co.il/services/${service.slug}`
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -44,9 +44,9 @@ export default function ServicePage({ service }) {
     url: pageUrl,
     provider: {
       '@type': 'LocalBusiness',
-      '@id': 'https://bereshit-construction.co.il/#business',
+      '@id': 'https://www.bereshit-builders.co.il/#business',
       name: 'בראשית ל.ש ייזום ובנייה בע״מ',
-      url: 'https://bereshit-construction.co.il',
+      url: 'https://www.bereshit-builders.co.il',
     },
     areaServed: { '@type': 'Country', name: 'Israel' },
   }
@@ -55,7 +55,7 @@ export default function ServicePage({ service }) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'דף הבית', item: 'https://bereshit-construction.co.il/' },
+      { '@type': 'ListItem', position: 1, name: 'דף הבית', item: 'https://www.bereshit-builders.co.il/' },
       { '@type': 'ListItem', position: 2, name: title, item: pageUrl },
     ],
   }

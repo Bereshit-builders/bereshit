@@ -1,7 +1,7 @@
 import { useSeoHead, HOME_ALTERNATES } from '../hooks/useSeoHead'
 import { useLang } from '../context/LanguageContext'
 
-const BASE = 'https://bereshit-construction.co.il'
+const BASE = 'https://www.bereshit-builders.co.il'
 
 const SEO = {
   he: {

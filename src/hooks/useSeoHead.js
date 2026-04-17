@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 
-const BASE = 'https://bereshit-construction.co.il'
+const BASE = 'https://www.bereshit-builders.co.il'
 
 /**
  * Imperatively manages <link rel="canonical"> and <link rel="alternate" hreflang>
