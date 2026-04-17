@@ -131,14 +131,6 @@ export default function Projects() {
               )}
             </h2>
           </div>
-          <button
-            style={{ background: 'none', border: '1px solid rgba(255,255,255,0.18)', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: 10, fontFamily: 'Heebo, sans-serif', fontWeight: 300, fontSize: '0.88rem', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.5)', transition: 'all 0.35s ease', padding: '12px 24px', borderRadius: 100 }}
-            onMouseEnter={e => { e.currentTarget.style.color = '#fff'; e.currentTarget.style.borderColor = 'rgba(255,255,255,0.5)'; e.currentTarget.style.background = 'rgba(255,255,255,0.06)' }}
-            onMouseLeave={e => { e.currentTarget.style.color = 'rgba(255,255,255,0.5)'; e.currentTarget.style.borderColor = 'rgba(255,255,255,0.18)'; e.currentTarget.style.background = 'none' }}
-            onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}>
-            <span>{isRTL ? 'כל הפרויקטים' : 'All Projects'}</span>
-            <svg width="14" height="8" viewBox="0 0 14 8" fill="none"><path d="M1 4H13M13 4L10 1M13 4L10 7" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round"/></svg>
-          </button>
         </div>
       </div>
 

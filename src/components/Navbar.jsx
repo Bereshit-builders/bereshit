@@ -122,10 +122,6 @@ export default function Navbar({ visible, soundEnabled, onToggleSound }) {
             {item.label}
           </button>
         ))}
-        <button onClick={() => go('#contact')} className="btn-primary"
-          style={{ animation: menuOpen ? 'fadeUp 0.5s 0.42s ease both' : 'none' }}>
-          <span>{t.nav.ctaButton}</span>
-        </button>
       </div>
 
       <style>{`
